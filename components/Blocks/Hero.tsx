@@ -25,7 +25,7 @@ const Hero = () => {
                 transition={{ duration: 0.7 }}
             >
                 <div className="flex flex-col items-start text-left">
-                    <h1 className="flex flex-col gap-3 text-[34px] font-bold tracking-tight sm:text-[58px]">
+                    <h1 className="flex flex-col gap-3 text-[32px] font-bold tracking-tight sm:text-[56px]">
                         <span className="leading-none">Run your</span>
                         <span className="bg-gradient-to-r from-sky-300 via-indigo-300 to-fuchsia-300 bg-clip-text leading-none text-5xl font-extrabold text-transparent sm:text-7xl">
                             Whole Business
