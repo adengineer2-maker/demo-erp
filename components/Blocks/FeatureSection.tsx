@@ -2,50 +2,46 @@
 
 import { cn } from "@/lib/utils";
 import {
-    BookOpen,
-    Clock,
-    MessageCircle,
-    Puzzle,
-    Users,
-    Zap,
+    Blocks,
+    ChartColumn,
+    Headset,
+    ShieldCheck,
+    SlidersHorizontal,
+    TrendingUp,
 } from "lucide-react";
 import { motion } from "motion/react";
 
 export function FeaturesSection() {
     const features = [
         {
-            title: "Trained On Your Own Content",
-            description:
-                "ChatDeck absorbs knowledge from your website, help docs, product guides, blog posts, PDFs, and FAQs — ensuring context-rich, accurate responses your customers can trust.",
-            icon: <BookOpen />,
+            title: "All in One System",
+            description: "Accounts, inventory, sales, production and HR work together.",
+            icon: <Blocks />,
         },
         {
-            title: "24/7 Real-Time Support",
-            description:
-                "Never miss a single customer again. From midnight queries to weekend pre-sales questions, ChatDeck handles it instantly, anytime, anywhere.",
-            icon: <Clock />,
+            title: "Real-Time Reports",
+            description: "See stock, cash and sales as they happen.",
+            icon: <ChartColumn />,
         },
         {
-            title: "Human-Like Interactions",
-            description:
-                "Designed to talk like a real support agent — friendly, natural, and no robotic AI vibes. Keeps conversations helpful and on-brand.",
-            icon: <MessageCircle />,
+            title: "Built Around Your Business",
+            description: "Modules and workflows can be adjusted to your process.",
+            icon: <SlidersHorizontal />,
         },
         {
-            title: "No Code Setup",
-            description: "Connect → Train → Publish. Literally minutes, not weeks — no developers, no complicated workflow.",
-            icon: <Zap />,
+            title: "Secure Access",
+            description: "Each user sees only what their role allows.",
+            icon: <ShieldCheck />,
         },
         {
-            title: "Integrates With Your Favorite Tools",
-            description: "Connect with CRM, WhatsApp, Messenger, Slack, Gmail, Intercom, HubSpot, Notion, and more — automate workflows end-to-end.",
-            icon: <Puzzle />,
+            title: "Easy to Grow",
+            description: "Add users, branches and modules when you need them.",
+            icon: <TrendingUp />,
         },
         {
-            title: "Smart Escalation",
-            description:
-                "Complex queries? No problem. ChatDeck hands off conversations to human agents with full chat history included.",
-            icon: <Users />,
+            title: "Training and Support",
+            description: "Your team gets help during and after setup.",
+            icon: <Headset />,
         },
     ];
     return (
@@ -58,11 +54,10 @@ export function FeaturesSection() {
                 transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             >
                 <h2 className="text-4xl md:text-5xl font-bold mb-4 text-neutral-800 dark:text-neutral-100">
-                    Why Choose ChatDeck?
+                    Why Choose Our ERP?
                 </h2>
                 <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-3xl mx-auto">
-                    Experience the future of customer support with AI that actually understands your business.
-                    Built for scale, designed for humans.
+                    One connected system for your accounts, stock, sales and team.
                 </p>
             </motion.div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 relative z-10">

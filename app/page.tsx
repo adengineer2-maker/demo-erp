@@ -9,9 +9,8 @@ import { TestimonialSection } from "@/components/Blocks/TestimonialSection";
 export default function Home() {
   return (
     <main className="min-h-screen bg-white dark:bg-black">
-      <div className="mx-auto max-w-7xl px-6 pt-40">
-        <Hero />
-        <LogoCarousel />
+      <Hero />
+      <div className="mx-auto max-w-7xl px-6 pt-4">
         <FeaturesSection />
         <TeamSection />
         <TestimonialSection />

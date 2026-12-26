@@ -1,5 +1,6 @@
 "use client"
 
+import { GalaxyBg } from "@/components/GalaxyBg"
 import { Badge } from '@/components/ui/badge'
 import { HeroVideoDialog } from "@/components/ui/hero-video-dialog"
 import { ShimmerButton } from "@/components/ui/shimmer-button"
@@ -49,67 +50,26 @@ const scaleInVariants: Variants = {
 
 const Hero = () => {
     return (
-        <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-        >
-            {/* Introducing ChatDeck */}
-            <motion.div
-                className="flex items-center justify-center"
-                variants={fadeUpVariants}
-            >
-                <Badge className="h-auto text-sm font-medium px-4 py-2 " variant={'outline'}>
-                    Trusted by 10k+ websites worldwide 🎉
-                </Badge>
-            </motion.div>
-
-            {/* Hero Text */}
-            <div className="text-center mt-8">
-                <motion.h1
-                    className="text-4xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-6xl"
-                    variants={fadeUpVariants}
-                >
-                    AI Chatbot for Customer Support.
-                </motion.h1>
-                <motion.p
-                    className="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-400 max-w-3xl mx-auto"
-                    variants={fadeUpVariants}
-                >
-                    It&apos;s like ChatGPT, but trained specifically on YOUR website. Automate your customer support & boost your customer&apos;s satisfaction. No Coding Required.
-                </motion.p>
-            </div>
-
-            {/* Hero Actions */}
-            <motion.div
-                className="my-6 mb-12 flex items-center justify-center gap-x-4"
-                variants={fadeUpVariants}
-            >
-                <ShimmerButton>Try For Free</ShimmerButton>
-            </motion.div>
-
-            {/* Hero Video */}
+        <div className="dark relative isolate flex min-h-svh items-center justify-center overflow-hidden bg-black px-6 py-32 text-center text-white">
+            <GalaxyBg />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black to-transparent backdrop-blur-md [mask-image:linear-gradient(to_top,black,transparent)]" />
             <motion.div
                 className="relative"
-                variants={scaleInVariants}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
             >
-                <HeroVideoDialog
-                    className="block dark:hidden"
-                    animationStyle="top-in-bottom-out"
-                    videoSrc="https://www.youtube.com/embed/qh3NGpYRG3I?si=4rb-zSdDkVK9qxxb"
-                    thumbnailSrc="https://startup-template-sage.vercel.app/hero-light.png"
-                    thumbnailAlt="Hero Video"
-                />
-                <HeroVideoDialog
-                    className="hidden dark:block"
-                    animationStyle="top-in-bottom-out"
-                    videoSrc="https://www.youtube.com/embed/qh3NGpYRG3I?si=4rb-zSdDkVK9qxxb"
-                    thumbnailSrc="https://startup-template-sage.vercel.app/hero-dark.png"
-                    thumbnailAlt="Hero Video"
-                />
+                <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">
+                    Run your whole business from one ERP
+                </h1>
+                <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-300">
+                    Accounts, stock, sales, production and payroll stay connected, so your reports match and decisions come faster.
+                </p>
+                <div className="mt-8 flex justify-center">
+                    <ShimmerButton>Book a free demo</ShimmerButton>
+                </div>
             </motion.div>
-
-        </motion.div>
+        </div>
     )
 }
 
