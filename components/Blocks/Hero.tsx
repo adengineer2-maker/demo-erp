@@ -19,18 +19,18 @@ const Hero = () => {
             <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black to-transparent backdrop-blur-md [mask-image:linear-gradient(to_top,black,transparent)]" />
 
             <motion.div
-                className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-2"
+                className="relative mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[auto_1fr]"
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.7 }}
             >
                 <div className="flex flex-col items-start text-left">
-                    <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">
-                        <span className="block">Run your</span>
-                        <span className="block bg-gradient-to-r from-sky-300 via-indigo-300 to-fuchsia-300 bg-clip-text pb-2 text-5xl font-extrabold text-transparent sm:text-7xl">
+                    <h1 className="flex flex-col gap-3 text-[34px] font-bold tracking-tight sm:text-[58px]">
+                        <span className="leading-none">Run your</span>
+                        <span className="bg-gradient-to-r from-sky-300 via-indigo-300 to-fuchsia-300 bg-clip-text leading-none text-5xl font-extrabold text-transparent sm:text-7xl">
                             Whole Business
                         </span>
-                        <span className="block">from One ERP Solution</span>
+                        <span className="leading-none sm:whitespace-nowrap">from One ERP Solution</span>
                     </h1>
                     <div className="mt-8">
                         <ShimmerButton>Book a free demo</ShimmerButton>
